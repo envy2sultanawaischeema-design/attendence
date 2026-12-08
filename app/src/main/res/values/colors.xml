@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#1A4B8C</color>
+    <color name="status_present">#2E7D32</color>
+    <color name="status_absent">#C62828</color>
+    <color name="status_late">#EF6C00</color>
+    <color name="status_leave">#1565C0</color>
+    <color name="warning_red">#B71C1C</color>
+</resources>

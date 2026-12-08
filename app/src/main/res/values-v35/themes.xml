@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Android 15+ (targetSdk 35) forces edge-to-edge layout, which draws content under the
+      action bar. This app uses a standard action bar, so keep the classic window layout.
+    -->
+    <style name="Theme.AttendanceApp" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+</resources>

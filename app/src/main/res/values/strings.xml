@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Attendance</string>
+
+    <!-- Login -->
+    <string name="login_title">Sign in to continue</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="action_login">Login</string>
+    <string name="demo_credentials">Demo accounts: admin / admin123 · teacher1 / teacher123 · student 5a01 / student123</string>
+    <string name="error_fields_required">Enter username and password</string>
+    <string name="error_invalid_credentials">Invalid username or password</string>
+
+    <!-- Common -->
+    <string name="action_logout">Logout</string>
+    <string name="action_add">Add</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_ok">OK</string>
+    <string name="discard_changes_title">Discard unsaved changes?</string>
+    <string name="discard_changes_message">You have marked students for this date without saving. Changing the date will discard them.</string>
+    <string name="action_delete">Delete</string>
+    <string name="confirm_delete_title">Delete?</string>
+    <string name="confirm_delete_message">Delete \"%1$s\"? This cannot be undone.</string>
+    <string name="error_required">Please fill all required fields</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="tap_to_open">Tap to mark attendance or view report</string>
+    <string name="error_select_class">Select a class for the student</string>
+    <string name="label_none">None</string>
+    <string name="label_teacher">Teacher</string>
+    <string name="label_class">Class</string>
+    <string name="empty_list">Nothing here yet. Tap + to add.</string>
+
+    <!-- Admin -->
+    <string name="admin_title">Admin dashboard</string>
+    <string name="stats_format">Students: %1$d · Teachers: %2$d · Classes: %3$d\nMarked today: %4$d of %5$d classes</string>
+    <string name="action_manage_classes">Manage classes</string>
+    <string name="action_manage_teachers">Manage teachers</string>
+    <string name="action_manage_students">Manage students</string>
+    <string name="action_reports">Class reports</string>
+
+    <!-- Manage lists -->
+    <string name="manage_classes_title">Classes</string>
+    <string name="manage_teachers_title">Teachers</string>
+    <string name="manage_students_title">Students</string>
+    <string name="hint_class_name">Class name, e.g. Grade 7-A</string>
+    <string name="hint_full_name">Full name</string>
+    <string name="hint_roll_no">Roll number</string>
+    <string name="error_class_has_students">Remove the students from this class first</string>
+    <string name="error_username_taken">Username already exists</string>
+    <string name="error_class_name_taken">A class with this name already exists</string>
+    <string name="roll_format">Roll %1$s · %2$s</string>
+    <string name="no_class_assigned">No class assigned</string>
+
+    <!-- Teacher -->
+    <string name="teacher_title">My classes</string>
+    <string name="welcome_format">Welcome, %1$s</string>
+    <string name="action_mark_attendance">Mark attendance</string>
+    <string name="action_view_report">View report</string>
+    <string name="no_classes_assigned">No classes are assigned to you yet.</string>
+
+    <!-- Mark attendance -->
+    <string name="mark_attendance_title">Mark attendance</string>
+    <string name="label_date_format">Date: %1$s</string>
+    <string name="action_change_date">Change date</string>
+    <string name="action_mark_all_present">Mark all present</string>
+    <string name="attendance_saved">Attendance saved</string>
+    <string name="error_save_failed">Could not save attendance. Please try again.</string>
+    <string name="no_students">No students in this class</string>
+    <string name="tap_to_change_status">Tap a row to change its status</string>
+
+    <!-- Reports -->
+    <string name="report_title_format">Report: %1$s</string>
+    <string name="action_export_csv">Export CSV</string>
+    <string name="pick_class">Select class</string>
+    <string name="no_classes_found">No classes found</string>
+    <string name="csv_subject_format">Attendance report: %1$s</string>
+    <string name="csv_header">Roll No,Name,Present,Absent,Late,Leave,Attendance %</string>
+    <string name="summary_format">Present %1$d · Absent %2$d · Late %3$d · Leave %4$d · %5$s</string>
+    <string name="low_flag">LOW</string>
+
+    <!-- Student -->
+    <string name="student_title">My attendance</string>
+    <string name="roll_label_format">Roll: %1$s</string>
+    <string name="class_label_format">Class: %1$s</string>
+    <string name="percent_label">Attendance</string>
+    <string name="warning_low_attendance">Warning: your attendance is below the required 75%. Please talk to your teacher.</string>
+    <string name="counts_format">Present %1$d · Absent %2$d · Late %3$d · Leave %4$d</string>
+    <string name="history_title">History</string>
+    <string name="no_records">No attendance records yet</string>
+</resources>
